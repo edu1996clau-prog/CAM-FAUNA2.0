@@ -1,0 +1,6 @@
+{
+  "name": "CAM-FAUNA",
+  "description": "Sistema integral de recopilación, monitoreo de cámaras trampa, croquis espacial y seguimiento de fauna silvestre del Centro de Conservación El Reino del Machetero.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

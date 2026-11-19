@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="camera_cache" path="." />
+    <files-path name="app_media" path="media/" />
+    <files-path name="app_exports" path="exports/" />
+</paths>
